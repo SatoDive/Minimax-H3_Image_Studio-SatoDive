@@ -55,7 +55,7 @@ Generate crisp 16-megapixel images from text, edit existing photos with natural 
 - **Distilled `CFG 1.0` Architecture:** MiniMax-H3 Image is distilled for fast 6-step sampling at `CFG 1.0` (`euler` / `lcm`, `simple` scheduler). Pushing CFG high behaves differently than standard SDXL/Flux models.
 - **Character Swap Needs the Swap LoRA:** Pure photo editing (hair, clothes, objects) works natively with the base model, but full identity and outfit swapping requires the Character Swap LoRA enabled in Swap mode.
 - **Prompt Enhancer Uses Extra Memory:** The built-in `Prompt Writer LLM` loads a local Qwen VL model to rewrite prompts. If you are tight on system RAM/VRAM, you can bypass it and write prompts directly.
-- **High-Megapixel Speed on 12GB GPUs:** While the 21 GB `INT8` model runs cleanly on 12 GB VRAM (such as an RTX 3060), generating at `16 MP` or `24 MP` takes more time. Use `1 MP` or `4 MP` for fast drafts before rendering your final high-res image.
+- **High-Megapixel Speed on low vram GPUs:** While the 21 GB `INT8` model runs cleanly on low VRAM Gpu (such as an RTX 3060), generating at `16 MP` or `24 MP` takes more time. Use `1 MP` or `4 MP` for fast drafts before rendering your final high-res image.
 
 ## Support & credits
 
