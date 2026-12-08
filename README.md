@@ -48,7 +48,7 @@ Generate crisp 16-megapixel images from text, edit existing photos with natural 
 |---|---|
 | `H3_Image_Studio.json` | **H3 Image Pictures** -> **H3 Image Prompt Studio** -> **H3 Image Sampler** -> **H3 Image Output**. Handles Text-to-Image, Editing, and Character Swap in one graph. |
 
-> 📥 **Free Workflow & Prompts:** All test prompts and model download links are included directly in the sticky notes inside the workflow, also available on [Patreon](https://www.patreon.com/cw/SatoDive).
+> 📥 **Free Workflow & Prompts:** All test prompts and model download links are included directly in the sticky notes inside the workflow, also available on [Patreon](https://www.patreon.com/SatoDive/posts/minimax-h3-image-177624526).
 
 ## Limits (honest list)
 
