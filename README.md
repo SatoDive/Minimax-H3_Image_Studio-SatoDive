@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@SatoDive">
+  <a href="https://www.youtube.com/watch?v=q5zVHgV_n9c">
     <img src="https://img.youtube.com/vi/q5zVHgV_n9c/maxresdefault.jpg" alt="Watch the Tutorial on YouTube" width="85%">
   </a>
   <br>
