@@ -8,7 +8,7 @@
 <p align="center">
   <img alt="Model" src="https://img.shields.io/badge/model-MiniMax--H3_Image-f96854">
   <a href="https://www.youtube.com/@SatoDive"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-SatoDive-red"></a>
-  <a href="https://www.patreon.com/cw/SatoDive"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-SatoDive-f96854"></a>
+  <a href="https://www.patreon.com/SatoDive/posts/minimax-h3-image-177624526"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-SatoDive-f96854"></a>
 </p>
 
 <p align="center">
