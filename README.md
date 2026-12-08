@@ -33,7 +33,7 @@ Generate crisp 16-megapixel images from text, edit existing photos with natural 
 
 1. Clone or copy the `ComfyUI-H3-Image-Studio-SatoDive` folder into `ComfyUI/custom_nodes/`.
 2. Restart ComfyUI.
-3. Load the workflow from `workflows/` or grab the ready-to-use workflow (with all sample prompts & model links inside the notes) for free from the video description or [Patreon](https://www.patreon.com/cw/SatoDive).
+3. Load the workflow from `workflows/` or grab the ready-to-use workflow (with all sample prompts & model links inside the notes) for free from the video description or [Patreon](https://www.patreon.com/SatoDive/posts/minimax-h3-image-177624526).
 
 **Requirements:** A recent ComfyUI build with native MiniMax-H3 Image support, plus the following models (all download links are documented inside the workflow notes):
 - **Diffusion Model:** MiniMax-H3 Image (`INT8` 21 GB, `W4A8` 12 GB, or `GGUF` down to 8 GB)
