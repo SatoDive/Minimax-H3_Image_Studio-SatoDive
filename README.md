@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@SatoDive">
-    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg" alt="Watch the Tutorial on YouTube" width="85%">
+    <img src="https://img.youtube.com/vi/q5zVHgV_n9c/maxresdefault.jpg" alt="Watch the Tutorial on YouTube" width="85%">
   </a>
   <br>
   <i>▶️ Click the preview above to watch the full tutorial and breakdown on YouTube</i>
